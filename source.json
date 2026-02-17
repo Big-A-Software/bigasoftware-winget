@@ -1,0 +1,13 @@
+{
+  "Sources": [
+    {
+      "PackageIdentifier": "BigASoftware.DadsTextEditor",
+      "PackageVersion": "1.2.0",
+      "Manifests": [
+        {
+          "ManifestUrl": "https://raw.githubusercontent.com/Big-A-Software/bigasoftware-winget/main/BigASoftware.DadsTextEditor.yaml"
+        }
+      ]
+    }
+  ]
+}
