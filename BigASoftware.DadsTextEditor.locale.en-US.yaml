@@ -1,0 +1,22 @@
+# Created using wingetcreate 1.10.3.0
+# yaml-language-server: $schema=https://aka.ms/winget-manifest.defaultLocale.1.10.0.schema.json
+
+PackageIdentifier: BigASoftware.DadsTextEditor
+PackageVersion: 1.2.0
+PackageLocale: en-US
+Publisher: Big A Software
+PublisherUrl: https://big-a-software.github.io
+PublisherSupportUrl: https://big-a-software.github.io
+PrivacyUrl: https://big-a-software.github.io
+Author: big-a-software
+PackageName: Dad's Text Editor
+PackageUrl: https://big-a-software.github.io
+License: Proprietary
+LicenseUrl: https://big-a-software.github.io
+Copyright: https://big-a-software.github.io
+CopyrightUrl: https://big-a-software.github.io
+ShortDescription: A simple distraction-free text editor.
+Description: Dad's Text Editor is a lightweight and distraction-free text editor created by Big A Software. It provides a simple interface for writing and editing plain text without unnecessary features.
+Moniker: Dad's Text Editor
+ManifestType: defaultLocale
+ManifestVersion: 1.10.0
